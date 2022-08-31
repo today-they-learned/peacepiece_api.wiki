@@ -29,11 +29,17 @@
 ### Third party 설치하는 법
 
 ```shell
-# 가상환경 활성화 후에!
-# 설치
-> pip intall blahblah
-# 다른 작업자가 이를 알 수 있게, requirements.txt에 반영하기
-> pip freeze > requirements.txt
+# install 하기
+> pipenv install
+
+# 추가 패키지 설치하기
+> pipenv install 패키지명
+
+# 가상환경 쉘 들어가기
+> pipenv shell
+
+# 단일 명령어를 가상환경 내부 python으로 돌리기
+> pipenv run 명령어_블라블라
 ```
 
 ## 문서화 확인하는 방법
